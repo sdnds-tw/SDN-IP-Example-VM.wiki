@@ -1,19 +1,19 @@
-- Clone submodules
+Clone submodules
 ```bash
 $ git submodule update --init
 ```
 
-- Start VM
+Start VM
 ```bash
 $ vagrant up
 ```
 
-- Connect to vm via ssh
+Connect to vm via ssh
 ```bash
 $ vagrant ssh
 ```
 
-- Switch user to root
+Switch user to root
 ```bash
 $ sudo su
 ```
