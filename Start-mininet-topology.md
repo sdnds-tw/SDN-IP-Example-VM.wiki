@@ -1,4 +1,4 @@
-- Start demo mininet
+Start demo mininet
 ```bash
 $ # Use Quagga as BGP speaker
 $ ./sdnip_quagga.py
