@@ -1,4 +1,4 @@
 - Install demo VM
 - Start ONOS
 - Start mininet topology
-- Testing
+- Test SDN-IP
