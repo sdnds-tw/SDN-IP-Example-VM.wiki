@@ -18,3 +18,5 @@ onos> app activate org.onosproject.sdnip
 ```bash
 $ onos-netcfg $OC1 sdndstw-sdnip.json
 ```
+
+Next: [Start mininet topology](https://github.com/sdnds-tw/SDN-IP-Example-VM/wiki/Start-mininet-topology)
