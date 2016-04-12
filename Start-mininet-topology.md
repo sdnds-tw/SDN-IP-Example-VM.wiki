@@ -11,5 +11,5 @@ $ ./sdnip_gobgp.py
 
 There should be 4 OpenFlow switch, 1 TOR switch, 4 hosts for BGP router and 2 hosts
 
-![SDNIP Topology]()
+![SDNIP Topology](https://raw.githubusercontent.com/sdnds-tw/SDN-IP-Example-VM/master/screenshots/SDNIP-Topology.jpg)
 
