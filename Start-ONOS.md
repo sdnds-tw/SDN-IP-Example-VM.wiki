@@ -13,6 +13,7 @@ ONOS_USE_SSH=true
 ONOS_WEB_PASS=sdndstw
 ONOS_WEB_USER=sdndstw
 ```
+- IPs of `OCI`, `OC1` and `OCN` are depend on your configuration on VM instances
 
 Start ONOS
 ```bash
