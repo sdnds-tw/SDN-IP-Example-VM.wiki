@@ -1,6 +1,6 @@
 Check cell settings by cell command
 ```bash
-$ cell
+$ cell sdnds-tw
 ONOS_CELL=sdnds-tw
 OCI=10.0.2.15
 OC1=10.0.2.15
